@@ -467,7 +467,7 @@ const products = [
         subcategory: "Blenders",
         brand: "Rashnik",
         price: null,
-        image: "assets/images/products/home-appliances/blenders/brenda.png",
+        image: "assets/images/products/home-appliances/blenders/Brenda.png",
         availability: "in_stock"
     },
     {
