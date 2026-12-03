@@ -1,0 +1,290 @@
+
+/* =====================================
+   RELAX ENTERPRISES
+   RESPONSIVE STYLESHEET
+===================================== */
+
+/* TABLETS */
+@media (max-width: 992px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-nav {
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 125px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .hero-section {
+        padding: 75px 0;
+    }
+
+    .benefits-grid {
+        gap: 15px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* SMALL TABLETS AND LARGE PHONES */
+@media (max-width: 768px) {
+
+    .header-content {
+        min-height: 70px;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: transparent;
+        border: none;
+        color: var(--primary-color);
+        font-size: 27px;
+        order: 2;
+    }
+
+    .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        order: 4;
+        padding: 10px 0;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .main-nav.nav-open {
+        display: flex;
+    }
+
+    .main-nav a {
+        width: 100%;
+        padding: 12px 5px;
+    }
+
+    .header-actions {
+        margin-left: auto;
+        gap: 12px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .hero-text > p:not(.hero-label) {
+        font-size: 15px;
+    }
+
+    .featured-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner {
+        padding: 40px 0;
+    }
+
+    .page-banner h1 {
+        font-size: 29px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 480px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .header-content {
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .main-nav {
+        font-size: 14px;
+    }
+
+    .header-actions {
+        font-size: 13px;
+    }
+
+    .hero-section {
+        padding: 55px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .hero-text > p:not(.hero-label) {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        text-align: center;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .category-card {
+        padding: 20px 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .product-image {
+        height: 150px;
+        padding: 8px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-name {
+        font-size: 14px;
+    }
+
+    .product-price {
+        font-size: 14px;
+    }
+
+    .product-category {
+        font-size: 11px;
+    }
+
+    .btn {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .page-banner h1 {
+        font-size: 25px;
+    }
+
+    .cta-section h2 {
+        font-size: 25px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
+
+/* DESKTOP NAVIGATION */
+@media (min-width: 769px) {
+    .menu-toggle {
+        display: none;
+    }
+}
+/* SHOP PAGE RESPONSIVENESS */
+
+@media (max-width: 992px) {
+    .shop-controls {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .shop-intro {
+        text-align: center;
+    }
+
+    .shop-filters {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .shop-controls {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .shop-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-search input,
+    .shop-filters select {
+        width: 100%;
+    }
+
+    .shop-results {
+        font-size: 13px;
+    }
+}
